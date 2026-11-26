@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Haunted Hostel FF</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div><b>HAUNTED HOSTEL FF</b><small>Arcade Battle Prototype</small></div>
+  <div class="wallet">💎 <span id="diamonds">0</span> &nbsp; 🪙 <span id="coins">0</span></div>
+</header>
+<nav>
+  <button class="tab active" data-page="play">PLAY</button>
+  <button class="tab" data-page="shop">SHOP</button>
+  <button class="tab" data-page="rewards">REWARDS</button>
+  <button class="tab" data-page="locker">LOCKER</button>
+</nav>
+<main>
+<section id="play" class="page active">
+  <div class="hero">
+    <div>
+      <p class="eyebrow">BERMUDA-STYLE TRAINING ISLAND</p>
+      <h1>Survive the island.</h1>
+      <p>Collect coins, avoid the roaming bots and explore the map.</p>
+      <button id="startBtn" class="primary">START MATCH</button>
+    </div>
+    <div class="character">🧑🏻‍🚀</div>
+  </div>
+  <div class="game-wrap">
+    <canvas id="game" width="800" height="480" aria-label="Top-down island game"></canvas>
+    <div class="controls">
+      <div class="pad">
+        <button data-dir="up">▲</button>
+        <div><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div>
+      </div>
+      <button id="actionBtn" class="action">⚡ DASH</button>
+    </div>
+    <p class="hint">Move with WASD / arrow keys or touch controls. Collect ⭐ coins and avoid the patrol bots.</p>
+  </div>
+  <div class="stats">
+    <div><b id="matchStatus">Ready</b><small>Match status</small></div>
+    <div><b id="score">0</b><small>Coins collected this match</small></div>
+    <div><b>Training</b><small>Game mode</small></div>
+  </div>
+</section>
+
+<section id="shop" class="page">
+  <h2>Diamond Shop</h2>
+  <p class="muted">Demo shop only. No real payments are taken.</p>
+  <div class="topup card">
+    <div><b>Starter top-up</b><p>₹9 demo offer · 5000 Diamonds</p></div>
+    <button class="primary" id="topupBtn">GET DEMO DIAMONDS</button>
+  </div>
+  <h3>Bundles</h3>
+  <div class="items">
+    <article class="item"><div class="avatar hiphop">🎧</div><h3>Hip Hop Bundle</h3><p>Street-style custom outfit</p><b>💎 1200</b><button data-buy="hiphop" class="buy">BUY</button></article>
+    <article class="item"><div class="avatar sheru">🦁</div><h3>Sheru Bhai Bundle</h3><p>Custom lion-themed outfit</p><b>💎 1800</b><button data-buy="sheru" class="buy">BUY</button></article>
+  </div>
+  <h3>Weapon skins</h3>
+  <div class="items">
+    <article class="item"><div class="weapon">🔫</div><h3>AK – Neon</h3><p>Colourful custom finish</p><b>💎 450</b><button data-buy="ak" class="buy">BUY</button></article>
+    <article class="item"><div class="weapon">🔫</div><h3>MP40 – Frost</h3><p>Ice-inspired custom finish</p><b>💎 500</b><button data-buy="mp40" class="buy">BUY</button></article>
+    <article class="item"><div class="weapon">🔫</div><h3>M1887 – Ember</h3><p>Warm glowing custom finish</p><b>💎 550</b><button data-buy="m1887" class="buy">BUY</button></article>
+    <article class="item"><div class="weapon">🔫</div><h3>SCAR – Jungle</h3><p>Green custom finish</p><b>💎 400</b><button data-buy="scar" class="buy">BUY</button></article>
+  </div>
+</section>
+
+<section id="rewards" class="page">
+  <h2>Daily Rewards</h2>
+  <div class="card reward">
+    <div class="big">💎</div><div><h3>Daily login reward</h3><p>Collect 400 Diamonds once per day.</p></div>
+    <button class="primary" id="dailyBtn">CLAIM 400</button>
+  </div>
+  <p class="muted" id="dailyStatus">Your daily reward is ready.</p>
+</section>
+
+<section id="locker" class="page">
+  <h2>Your Locker</h2>
+  <p class="muted">Adam is unlocked automatically when the game starts.</p>
+  <div id="inventory" class="items"></div>
+</section>
+</main>
+<footer>Original fan-made prototype concept · Not affiliated with Garena or Free Fire.</footer>
+<script src="game.js"></script>
+</body>
+</html>
